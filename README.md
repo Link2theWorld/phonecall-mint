@@ -193,3 +193,9 @@ python -m http.server 5178
 
 - 图标、铃声都是本项目自己画、自己合成的，不含任何系统素材。
 - 请不要用这个组件冒充真人来电，或者把真人的肖像和声音接进去做成「真人通话」。
+
+## 联系 · Contact
+
+问题和建议请提 [Issue](https://github.com/Link2theWorld/phonecall-mint/issues)，也欢迎 Pull Request；其他事情请发邮件到 [i@fand.dev](mailto:i@fand.dev)。
+
+Questions and suggestions: open an [issue](https://github.com/Link2theWorld/phonecall-mint/issues); pull requests are welcome. Anything else: [i@fand.dev](mailto:i@fand.dev).
